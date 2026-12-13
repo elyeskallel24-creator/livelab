@@ -1,0 +1,24 @@
+{
+	"name": "bxb",
+	"pages_build_output_dir": "./public",
+	"compatibility_date": "2026-12-01",
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_name": "livelab",
+			"database_id": "ce2cdcca-2e08-48c7-aca4-22620a23fadb"
+		},
+		{
+			"binding": "livelab",
+			"database_name": "livelab",
+			"database_id": "ce2cdcca-2e08-48c7-aca4-22620a23fadb",
+			"remote": true
+		}
+	],
+	"vars": {
+		"DAILY_CAP": "400",
+		"GROQ_MODEL": "openai/gpt-oss-120b",
+		"GEMINI_MODEL": "gemini-2.5-flash",
+		"OPENROUTER_MODEL": "openrouter/free"
+	}
+}
